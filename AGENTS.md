@@ -1,0 +1,12 @@
+# MiniMind Lab working rules
+
+- Read [the full project plan](docs/PROJECT_PLAN.md), [the Lab README](docs/README.md), upstream `README_en.md`, and the latest milestone handover. Check Git status and applicable repository instructions before editing. State the proposed changes and affected paths before the first edit.
+- Work only on the milestone the owner has approved. M0 ends with the repository audit and source freeze. Starting M1 requires explicit owner approval.
+- Preserve the MiniMind upstream baseline at `96de8920ad12d888fb5c1c8ab4a42065f4c2ed98`. Use the bundled tokenizer and dense configuration. Keep upstream model, training algorithms, and defaults intact during reproduction. Record any separately approved deviation and its reason. Keep Lab additions isolated where practical and validate any changed behavior.
+- Preserve the Apache 2.0 licence, source history, attribution, and existing notices. Identify modified upstream files. Review dataset, tokenizer, checkpoint, and output rights for each intended use before acquisition or release.
+- M0 permits metadata and lightweight local inspection. Dataset or weight downloads, training, GPU workloads, Slurm submissions, and deployment are outside M0. In later approved milestones, get explicit owner authorization for downloads, substantial compute, services, and publication. Follow applicable NUS SoC policy. Never train on login nodes or expose an institutional compute node as a public API.
+- Keep MiniMind code, data, environments, scratch paths, checkpoints, and logs separate from LedgerLens. Leave the LedgerLens project untouched.
+- Keep secrets, raw corpora, weights, private logs, and caches out of Git. Keep raw inputs immutable. Record data and tokenizer revisions and hashes, split identity, configuration, source SHA and status, framework versions, seed, hardware, and checkpoint lineage as applicable. Use separate run locations and preserve last-known-good artifacts.
+- Keep Git staging, commits, pushes, public pull requests, and artifact uploads under the owner's explicit control.
+- Report verified observations and validation evidence separately from interpretations and proposed work. Label random initialization, pretraining, and SFT checkpoint lineage accurately. Record failures and unresolved decisions without inventing results, costs, timing, permissions, or licence coverage.
+- Update the milestone handover with scope, exact files inspected and changed, validation results, artifacts, open decisions, and the next milestone awaiting approval.
