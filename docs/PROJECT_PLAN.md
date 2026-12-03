@@ -521,4 +521,10 @@ The pinned README's headline note and its mini-run cost table describe different
 
 M0 inspection and documentation are complete. M1 awaits explicit owner approval.
 
+### M1.1 decision record — 3 December 2026
+
+The owner accepted M0 at `8a8e9ec1077c3e7a65dd68c1cdd8b8df48193487` and approved M1.1 only, including the specified runtime and dependency downloads. The Windows CPU environment was set up with CPython 3.10.22 and a resolved, verified uv lock. The upstream source pin remains `96de8920ad12d888fb5c1c8ab4a42065f4c2ed98`. See the [M1.1 environment handover](M1_1_ENVIRONMENT.md) for commands and observed results.
+
+M1.1 is complete. The broader M1 learning and runtime checks remain open. M1.2 awaits explicit owner approval.
+
 **End of planning document.**

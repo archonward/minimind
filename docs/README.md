@@ -6,6 +6,7 @@ The M0 source baseline is `96de8920ad12d888fb5c1c8ab4a42065f4c2ed98` from Jingya
 
 - [Project plan](PROJECT_PLAN.md) records the goals, milestone gates, and evidence requirements.
 - [M0 technical audit and handover](M0_AUDIT.md) records the commit, configuration, training paths, dataset evidence, and decisions still open.
+- [M1.1 Windows CPU environment](M1_1_ENVIRONMENT.md) records the locked setup, recreation commands, and validation results.
 - [AGENTS.md](../AGENTS.md) defines the rules for work in this repository.
 
-M0 stops at inspection and documentation. Dataset acceptance, training, and the showcase are future work. M1 requires explicit owner approval.
+M0 and M1.1 are complete. M1.2 awaits explicit owner approval. Dataset acceptance, training, and the showcase are future work.

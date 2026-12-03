@@ -4,3 +4,16 @@ __pycache__/
 out
 website/
 docs-minimind/
+
+# MiniMind Lab local environments and generated artifacts
+/.venv/
+/.lab-local/
+/lab/env/windows-cpu/.venv/
+/dataset/*.jsonl
+/checkpoints/
+/logs/
+/model/*.pth
+/model/*.pt
+/model/*.safetensors
+/model/*.bin
+/model/*.gguf
