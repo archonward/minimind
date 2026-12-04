@@ -1,7 +1,8 @@
 # MiniMind Lab — Project Grounding Plan (v1.0)
 
 **Date:** 3 December 2026  
-**Status:** Planning only. No MiniMind fork, training run, model checkpoint, experiment result, or public demo is claimed as completed.  
+**Current status:** M0, M1.1 and M1.2 are complete. M1.3 awaits owner approval. The dated records in §16 track milestone results and supersede the initial planning assumptions.
+
 **Purpose:** Authoritative working plan for the project owner and Codex. This document defines the intent, staged implementation, evidence standards, operating constraints, and decision gates; it is **not** a command to execute every stage immediately.
 
 ## 0. Executive decision record
@@ -526,5 +527,11 @@ M0 inspection and documentation are complete. M1 awaits explicit owner approval.
 The owner accepted M0 at `8a8e9ec1077c3e7a65dd68c1cdd8b8df48193487` and approved M1.1 only, including the specified runtime and dependency downloads. The Windows CPU environment was set up with CPython 3.10.22 and a resolved, verified uv lock. The upstream source pin remains `96de8920ad12d888fb5c1c8ab4a42065f4c2ed98`. See the [M1.1 environment handover](M1_1_ENVIRONMENT.md) for commands and observed results.
 
 M1.1 is complete. The broader M1 learning and runtime checks remain open. M1.2 awaits explicit owner approval.
+
+### M1.2 decision record — 4 December 2026
+
+The owner accepted M1.1 at `48c16a6696e00ff40b95200a853af492f6a7d26e` and approved M1.2. The bundled tokenizer was validated offline using the locked Windows CPU environment. Thirteen synthetic text cases and eight chat-template cases ran, and 11 automated tests passed. The upstream source pin and locked dependencies are unchanged. See the [M1.2 tokenizer handover](M1_2_TOKENIZER.md) for the experiments and owner learning questions.
+
+M1.2 is complete. Owner learning review and M1.3 model instantiation are separate. The broader M1 remains open.
 
 **End of planning document.**
