@@ -1,7 +1,7 @@
 # MiniMind Lab — Project Grounding Plan (v1.0)
 
 **Date:** 3 December 2026  
-**Current status:** M0, M1.1 and M1.2 are complete. M1.3 awaits owner approval. The dated records in §16 track milestone results and supersede the initial planning assumptions.
+**Current status:** M0 and M1.1–M1.3 are complete. M1.4 awaits owner learning review and approval. The dated records in §16 track milestone results and supersede the initial planning assumptions.
 
 **Purpose:** Authoritative working plan for the project owner and Codex. This document defines the intent, staged implementation, evidence standards, operating constraints, and decision gates; it is **not** a command to execute every stage immediately.
 
@@ -533,5 +533,11 @@ M1.1 is complete. The broader M1 learning and runtime checks remain open. M1.2 a
 The owner accepted M1.1 at `48c16a6696e00ff40b95200a853af492f6a7d26e` and approved M1.2. The bundled tokenizer was validated offline using the locked Windows CPU environment. Thirteen synthetic text cases and eight chat-template cases ran, and 11 automated tests passed. The upstream source pin and locked dependencies are unchanged. See the [M1.2 tokenizer handover](M1_2_TOKENIZER.md) for the experiments and owner learning questions.
 
 M1.2 is complete. Owner learning review and M1.3 model instantiation are separate. The broader M1 remains open.
+
+### M1.3 decision record — 4 December 2026
+
+The owner accepted M1.2 at `7e21b83a22d4f0ec08331833e9dce346a8138244`, completed the tokenizer learning review and authorized M1.3. The original native dense model constructed on CPU with 63,912,192 unique trainable parameters, matching the M0 calculation. The local checks confirmed tied weights, rotary buffers and repeatable sampled initialization. Nineteen tests passed, including the tokenizer regression suite. See the [M1.3 model structure handover](M1_3_MODEL_STRUCTURE.md) for measurements and learning questions.
+
+M1.3 is complete. The broader M1 remains open. M1.4 forward-pass checks require separate owner approval after the learning review.
 
 **End of planning document.**
