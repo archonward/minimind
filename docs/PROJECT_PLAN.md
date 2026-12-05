@@ -1,7 +1,7 @@
 # MiniMind Lab — Project Grounding Plan (v1.0)
 
 **Date:** 3 December 2026  
-**Current status:** M0 and M1.1–M1.3 are complete. M1.4 awaits owner learning review and approval. The dated records in §16 track milestone results and supersede the initial planning assumptions.
+**Current status:** M0 and M1.1–M1.4 are complete. M1.5 awaits owner review and approval. The dated records in §16 track milestone results and supersede the initial planning assumptions.
 
 **Purpose:** Authoritative working plan for the project owner and Codex. This document defines the intent, staged implementation, evidence standards, operating constraints, and decision gates; it is **not** a command to execute every stage immediately.
 
@@ -539,5 +539,11 @@ M1.2 is complete. Owner learning review and M1.3 model instantiation are separat
 The owner accepted M1.2 at `7e21b83a22d4f0ec08331833e9dce346a8138244`, completed the tokenizer learning review and authorized M1.3. The original native dense model constructed on CPU with 63,912,192 unique trainable parameters, matching the M0 calculation. The local checks confirmed tied weights, rotary buffers and repeatable sampled initialization. Nineteen tests passed, including the tokenizer regression suite. See the [M1.3 model structure handover](M1_3_MODEL_STRUCTURE.md) for measurements and learning questions.
 
 M1.3 is complete. The broader M1 remains open. M1.4 forward-pass checks require separate owner approval after the learning review.
+
+### M1.4 decision record — 5 December 2026
+
+The owner accepted M1.3 at `bf91206d9216d2bd46bf75064e104eda0f0139ba`, completed the learning review and authorized M1.4. The first native CPU forward on the ten-token example produced finite logits of shape `[1,10,6400]`. The eight block outputs preserved width 768, repeated logits matched exactly, and fingerprints of all 90 unique parameter tensors were unchanged. All 26 tests passed. See the [M1.4 forward-pass handover](M1_4_FORWARD_PASS.md) for the trace, measurements and short learning review.
+
+M1.4 is complete. The broader M1 remains open. M1.5 requires separate owner review and approval.
 
 **End of planning document.**
