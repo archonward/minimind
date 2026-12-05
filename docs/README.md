@@ -9,6 +9,7 @@ The M0 source baseline is `96de8920ad12d888fb5c1c8ab4a42065f4c2ed98` from Jingya
 - [M1.1 Windows CPU environment](M1_1_ENVIRONMENT.md) records the locked setup, recreation commands, and validation results.
 - [M1.2 tokenizer fundamentals](M1_2_TOKENIZER.md) records the local tokenizer experiments, regression tests, and owner learning questions.
 - [M1.3 model structure](M1_3_MODEL_STRUCTURE.md) records the verified parameter count, weight tying, initialization and CPU storage measurements.
+- [M1.4 forward pass](M1_4_FORWARD_PASS.md) records the observed CPU tensor shapes, logits, parameter checks, and a short learning review.
 - [AGENTS.md](../AGENTS.md) defines the rules for work in this repository.
 
-M0 and M1.1–M1.3 are complete. M1.4 awaits owner learning review and explicit approval. Dataset acceptance, training, and the showcase are future work.
+M0 and M1.1–M1.4 are complete. M1.5 awaits owner review and explicit approval. Dataset acceptance, training, and the showcase are future work.
